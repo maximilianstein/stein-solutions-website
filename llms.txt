@@ -1,0 +1,30 @@
+# Stein Solutions
+
+> Unternehmensberatung von Maximilian Stein (Einzelunternehmen, Georgsmarienhütte bei Osnabrück). Beratungsfelder: Automotive, Schadenmanagement, CO2-Credits (THG-Quote), Digitalisierung und Company Building. Referenzen auf Anfrage.
+
+Die Website ist zweisprachig (Deutsch und Englisch). Beide Sprachfassungen stehen im HTML jeder Seite;
+deutscher Text in `<span class="de">`, englischer Text in `<span class="en">`.
+
+## Unternehmensdaten
+
+- Stein Solutions, Inh. Maximilian Stein
+- Anschrift: Dröper 5, 49124 Georgsmarienhütte, Deutschland
+- E-Mail: m.stein@stein-ventures.com
+- USt-IdNr.: DE318778322
+- LinkedIn: https://www.linkedin.com/in/maximilian-stein/
+
+## Leistungen
+
+- Automotive: Strategie, Organisation und Vertrieb für Betriebe und Gruppen in Handel und Reparatur; Schadenprozesse zwischen Werkstatt, Flotte und Versicherer aufsetzen, steuern und digitalisieren
+- CO2-Credits: Markteintritt, Vermarktung und Partnerschaften im Handel mit THG-Quoten und CO2-Zertifikaten
+- Digitalisierung: Auswahl, Einführung und Verankerung von Software und KI im Tagesgeschäft
+- Company Building: Neue Geschäftsmodelle und Ausgründungen für Unternehmen, gemeinsam mit zwei Partnern
+
+## Seiten
+
+- [Startseite](https://www.steinsolutions.de/): Positionierung der Beratung.
+- [Leistungen](https://www.steinsolutions.de/leistungen.html): Die vier Beratungsfelder.
+- [Profil](https://www.steinsolutions.de/profil.html): Werdegang von Maximilian Stein als Zeitstrahl.
+- [Kontakt](https://www.steinsolutions.de/kontakt.html): Kontaktaufnahme per E-Mail.
+- [Impressum](https://www.steinsolutions.de/impressum.html): Pflichtangaben nach § 5 DDG.
+- [Datenschutz](https://www.steinsolutions.de/datenschutz.html): Datenschutzerklärung nach DSGVO.
