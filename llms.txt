@@ -24,7 +24,6 @@ deutscher Text in `<span class="de">`, englischer Text in `<span class="en">`.
 
 - [Startseite](https://www.steinsolutions.de/): Positionierung der Beratung.
 - [Leistungen](https://www.steinsolutions.de/leistungen.html): Die vier Beratungsfelder.
-- [Profil](https://www.steinsolutions.de/profil.html): Werdegang von Maximilian Stein als Zeitstrahl.
 - [Kontakt](https://www.steinsolutions.de/kontakt.html): Kontaktaufnahme per E-Mail.
 - [Impressum](https://www.steinsolutions.de/impressum.html): Pflichtangaben nach § 5 DDG.
 - [Datenschutz](https://www.steinsolutions.de/datenschutz.html): Datenschutzerklärung nach DSGVO.
