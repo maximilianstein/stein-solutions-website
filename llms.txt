@@ -2,8 +2,8 @@
 
 > Unternehmensberatung von Maximilian Stein (Einzelunternehmen, Georgsmarienhütte bei Osnabrück). Beratungsfelder: Automotive, Schadenmanagement, CO2-Credits (THG-Quote), Digitalisierung und Company Building. Referenzen auf Anfrage.
 
-Die Website ist zweisprachig (Deutsch und Englisch). Beide Sprachfassungen stehen im HTML jeder Seite;
-deutscher Text in `<span class="de">`, englischer Text in `<span class="en">`.
+Die Website ist zweisprachig. Die deutsche Fassung liegt im Hauptverzeichnis, die englische unter `/en/`
+mit denselben Dateinamen.
 
 ## Unternehmensdaten
 
